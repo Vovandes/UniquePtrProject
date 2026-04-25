@@ -1,0 +1,28 @@
+# Сборочная директория CMake
+build/
+out/
+
+# Специфичные для Visual Studio
+.vs/
+*.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.suo
+*.opendb
+*.db
+
+# Артефакты компиляции
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Временные файлы
+*.log
+*.tmp
